@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "name": "Jayesh",
+        "age": 20,
+        "course": "Computer Science",
+        "marks": 85.5
+    },
+    {
+        "id": 2,
+        "name": "Rohit",
+        "age": 22,
+        "course": "Mathematics",
+        "marks": 78.0
+    },
+    {
+        "id": 3,
+        "name": "Suresh",
+        "age": 21,
+        "course": "Physics",
+        "marks": 82.0
+    },
+    {
+        "id": 4,
+        "name": "Amit",
+        "age": 23,
+        "course": "Chemistry",
+        "marks": 75.0
+    },
+    {
+        "id": 5,
+        "name": "Priya",
+        "age": 20,
+        "course": "Biology",
+        "marks": 88.5
+    },
+    {
+        "id": 6,
+        "name": "Neha",
+        "age": 22,
+        "course": "Mathematics",
+        "marks": 78.0
+    },
+    {
+        "id": 7,
+        "name": "Rahul",
+        "age": 21,
+        "course": "Physics",
+        "marks": 82.0
+    }
+]
