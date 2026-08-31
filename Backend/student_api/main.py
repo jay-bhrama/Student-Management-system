@@ -32,6 +32,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:8080",
         "http://127.0.0.1:8080",
+        "https://student-management-system-8lwbcsbfj-jayesh-86c0.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
